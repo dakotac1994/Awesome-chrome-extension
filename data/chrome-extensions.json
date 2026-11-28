@@ -936,6 +936,18 @@
     "unverified_reason": null
   },
   {
+    "name": "Renota",
+    "description": "AI reading assistant in the browser sidebar: select text on any page to ask questions and get answers with numbered citations, then save them to a searchable knowledge base with Markdown/HTML/PDF export. Free with an optional Pro plan.",
+    "license": "proprietary",
+    "category": "newtab-reading",
+    "repo": null,
+    "homepage": "https://chromewebstore.google.com/detail/renota/iebpcobgihlbcndpbmjcjdloegoedbel",
+    "official_site": "https://www.werenota.com",
+    "stars": null,
+    "verified": true,
+    "unverified_reason": null
+  },
+  {
     "name": "Surfingkeys",
     "description": "Vim-style keyboard control plus JavaScript-configurable custom keymaps, session management, and page capture (rated 4.7 on the CWS).",
     "license": "MIT",

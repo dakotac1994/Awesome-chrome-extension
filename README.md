@@ -158,7 +158,7 @@ A curated list of Chrome/Chromium browser extensions for the **Manifest V3 era**
 
 *Upgrade everyday browsing: new-tab dashboards, reader modes, dark mode everywhere, keyboard navigation, and handy utilities.*
 
-(8 entries)
+(9 entries)
 
 - [Dark Reader](https://chromewebstore.google.com/detail/dark-reader/eimadpbcbfnmbkopoojfekhnkhdbieeh) — Open-source extension that analyzes pages and generates a dark mode for every website to reduce eyestrain.
 - [Honey: Automated Coupons & Rewards](https://chromewebstore.google.com/detail/honey-automated-coupons-r/bmnlcjabgnpnenekpadlanbbkooimhnj) — Auto-applies coupon codes at checkout across 30,000+ sites, with rewards and price-drop tracking (17M+ users). *(proprietary)*
@@ -166,6 +166,7 @@ A curated list of Chrome/Chromium browser extensions for the **Manifest V3 era**
 - [Momentum](https://chromewebstore.google.com/detail/momentum/laookkfknpbbblfpciffpaejjkokdgca) — Replaces the new tab with a calm dashboard: daily photo, focus prompt, to-do list, weather, and shortcuts; Plus tier adds task-manager integrations and AI features. *(proprietary)*
 - [Rakuten: Get Cash Back For Shopping](https://chromewebstore.google.com/detail/rakuten-get-cash-back-for/chhjbpecpncaggjpdakmflnfcopglcmi) — Activates cash back at 3,500+ stores with one click, plus automatic coupon codes and price comparison. *(proprietary)*
 - [Read Aloud: A Text to Speech Voice Reader](https://chromewebstore.google.com/detail/read-aloud-a-text-to-spee/hdhinadidafjejdhmfkjgnolgimiaplp) — One-click text-to-speech for web articles in 40+ languages, using browser voices or optional cloud AI voices; open source.
+- [Renota](https://chromewebstore.google.com/detail/renota/iebpcobgihlbcndpbmjcjdloegoedbel) — AI reading assistant in the browser sidebar: select text on any page to ask questions and get answers with numbered citations, then save them to a searchable knowledge base with Markdown/HTML/PDF export. Free with an optional Pro plan. *(proprietary)*
 - [Surfingkeys](https://chromewebstore.google.com/detail/surfingkeys/gfbliohnnapiefjpjlpjnehglfpaknnc) — Vim-style keyboard control plus JavaScript-configurable custom keymaps, session management, and page capture (rated 4.7 on the CWS).
 - [Vimium](https://chromewebstore.google.com/detail/vimium/dbepggeogbaibhgnhhndojpepiihcmeb) — Keyboard-driven browsing in the spirit of Vim: scroll, open links, search tabs, and manage windows without the mouse.
 
