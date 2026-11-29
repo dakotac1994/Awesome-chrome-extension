@@ -552,6 +552,18 @@
     "unverified_reason": null
   },
   {
+    "name": "Lilotab",
+    "description": "Hold the shortcut to browse or close tabs by window; press F while holding, then let go and type to search titles and URLs across windows, or tap to return to your last used tab. Free; desktop Chrome 148+, not Incognito; source available (PolyForm Perimeter 1.0.1, no SPDX id).",
+    "license": null,
+    "category": "tab-management",
+    "repo": null,
+    "homepage": "https://chromewebstore.google.com/detail/lilotab/jhdobndbhplpfcaaebplenpkdakdcamb",
+    "official_site": null,
+    "stars": null,
+    "verified": true,
+    "unverified_reason": null
+  },
+  {
     "name": "OneTab",
     "description": "Converts all open tabs into a single list to cut clutter and memory use; restore tabs individually or all at once. (Listed only in this category per dedup rule.)",
     "license": "proprietary",

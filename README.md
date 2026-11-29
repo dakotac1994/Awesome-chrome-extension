@@ -1,8 +1,8 @@
 # Awesome Chrome Extensions
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Entries](https://img.shields.io/badge/entries-80-blue)](data/chrome-extensions.json)
-[![Verified](https://img.shields.io/badge/verified-80%2F80-brightgreen)](docs/status-changes.md)
+[![Entries](https://img.shields.io/badge/entries-81-blue)](data/chrome-extensions.json)
+[![Verified](https://img.shields.io/badge/verified-81%2F81-brightgreen)](docs/status-changes.md)
 [![CI](https://github.com/dakotac1994/Awesome-chrome-extension/actions/workflows/ci.yml/badge.svg)](https://github.com/dakotac1994/Awesome-chrome-extension/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -104,8 +104,9 @@ A curated list of Chrome/Chromium browser extensions for the **Manifest V3 era**
 
 *Tame tab overload: session managers, tab organizers, and automatic tab discarders.*
 
-(7 entries)
+(8 entries)
 
+- [Lilotab](https://chromewebstore.google.com/detail/lilotab/jhdobndbhplpfcaaebplenpkdakdcamb) — Hold the shortcut to browse or close tabs by window; press F while holding, then let go and type to search titles and URLs across windows, or tap to return to your last used tab. Free; desktop Chrome 148+, not Incognito; source available (PolyForm Perimeter 1.0.1, no SPDX id).
 - [OneTab](https://chromewebstore.google.com/detail/onetab/chphlpgkkbolifaimnlloiipkdnihall) — Converts all open tabs into a single list to cut clutter and memory use; restore tabs individually or all at once. (Listed only in this category per dedup rule.) *(proprietary)*
 - [Session Buddy](https://chromewebstore.google.com/detail/session-buddy-tab-bookmar/edacconmaakjimmfgnblocblbcdcpbko) — Privacy-first session manager: save, organize, and restore sessions, tabs, and bookmarks. v4.0.0 is Manifest V3 compliant. *(proprietary)*
 - [Tab Manager Plus for Chrome](https://chromewebstore.google.com/detail/tab-manager-plus-for-chro/cnkdjjdmfiffagllbiiilooaoofcoeff) — Finds open tabs across windows, spots duplicates, and caps tabs per window (rated 4.7 on the CWS). *(proprietary)*
