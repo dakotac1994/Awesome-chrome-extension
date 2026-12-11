@@ -1,8 +1,8 @@
 # Awesome Chrome Extensions
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Entries](https://img.shields.io/badge/entries-80-blue)](data/chrome-extensions.json)
-[![Verified](https://img.shields.io/badge/verified-80%2F80-brightgreen)](docs/status-changes.md)
+[![Entries](https://img.shields.io/badge/entries-81-blue)](data/chrome-extensions.json)
+[![Verified](https://img.shields.io/badge/verified-81%2F81-brightgreen)](docs/status-changes.md)
 [![CI](https://github.com/dakotac1994/Awesome-chrome-extension/actions/workflows/ci.yml/badge.svg)](https://github.com/dakotac1994/Awesome-chrome-extension/actions)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -88,8 +88,9 @@ A curated list of Chrome/Chromium browser extensions for the **Manifest V3 era**
 
 *Get work done: web clippers, writing assistants, to-do lists, and time trackers.*
 
-(9 entries)
+(10 entries)
 
+- [500Toolbox Instant Tools](https://chromewebstore.google.com/detail/500toolbox-instant-tools/cgecinliplcffjooacibljcgdedpbhbg) - Opens a searchable palette of 500+ free online tools from any tab, with favourites, recent tools and a full-page screenshot tool. Manifest V3, free, with no account and no host permissions. *(proprietary)*
 - [Clockify Time Tracker](https://chromewebstore.google.com/detail/clockify-time-tracker/pmjeegjhjdlccodhacdgbgfagbpmccpe) — One-click time tracker with 50+ web-app integrations, idle detection, reminders, and a built-in Pomodoro timer.
 - [Evernote Web Clipper](https://chromewebstore.google.com/detail/evernote-web-clipper/pioclpoplcdbaefihamjohnefbikjilc) — Clip articles, web pages, and screenshots into Evernote, with annotation tools and a distraction-free article view. *(proprietary)*
 - [Grammarly: AI Writing Assistant and Grammar Checker](https://chromewebstore.google.com/detail/grammarly-ai-writing-assi/kbfnbcaeplbcioakkpcpgfkobkghlhen) — Checks grammar, spelling, and tone as you type across the web, with AI-powered rewriting suggestions. *(proprietary)*
