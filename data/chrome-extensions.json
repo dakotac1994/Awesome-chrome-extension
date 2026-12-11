@@ -444,7 +444,19 @@
     "unverified_reason": null
   },
   {
-    "name": "Clockify Time Tracker",
+    "name": "500Toolbox Instant Tools", 
+    "description": "Opens a searchable palette of 500+ free online tools from any tab, with favourites, recent tools and a full-page screenshot tool. Manifest V3, free, with no account and no host permissions.", 
+    "license": "proprietary", 
+    "category": "productivity", 
+    "repo": null, 
+    "homepage": "https://chromewebstore.google.com/detail/500toolbox-instant-tools/cgecinliplcffjooacibljcgdedpbhbg", 
+    "official_site": "https://www.500toolbox.com/", 
+    "stars": null, 
+    "verified": true, 
+    "unverified_reason": null 
+  }, 
+    { 
+      "name": "Clockify Time Tracker",
     "description": "One-click time tracker with 50+ web-app integrations, idle detection, reminders, and a built-in Pomodoro timer.",
     "license": "BSD-3-Clause",
     "category": "productivity",
